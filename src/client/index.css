@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  /* Form inputs */
+  .input-base {
+    @apply block w-full rounded-lg border border-gray-300 px-3 py-2 text-sm text-gray-900
+           placeholder-gray-400 focus:border-indigo-500 focus:outline-none focus:ring-1
+           focus:ring-indigo-500 disabled:bg-gray-50 disabled:text-gray-500;
+  }
+
+  /* Buttons */
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-4 py-2 bg-indigo-600 text-white text-sm
+           font-medium rounded-lg hover:bg-indigo-700 transition-colors disabled:opacity-50;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 px-4 py-2 bg-white text-gray-700 text-sm
+           font-medium rounded-lg border border-gray-300 hover:bg-gray-50 transition-colors;
+  }
+  .btn-danger {
+    @apply inline-flex items-center gap-2 px-4 py-2 bg-red-600 text-white text-sm
+           font-medium rounded-lg hover:bg-red-700 transition-colors;
+  }
+  .btn-danger-sm {
+    @apply inline-flex items-center gap-1.5 px-3 py-1.5 bg-red-600 text-white text-xs
+           font-medium rounded-md hover:bg-red-700 transition-colors;
+  }
+  .btn-secondary-sm {
+    @apply inline-flex items-center gap-1.5 px-3 py-1.5 bg-white text-gray-700 text-xs
+           font-medium rounded-md border border-gray-300 hover:bg-gray-50 transition-colors;
+  }
+  .btn-icon {
+    @apply p-1.5 text-gray-400 hover:text-indigo-600 hover:bg-indigo-50 rounded transition-colors;
+  }
+
+  /* DataTables export buttons */
+  .btn-dt-export {
+    @apply inline-flex items-center gap-1.5 px-3 py-1.5 bg-white text-gray-700 text-xs
+           font-medium rounded-md border border-gray-300 hover:bg-gray-50 transition-colors;
+  }
+}
