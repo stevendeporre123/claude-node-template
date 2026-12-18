@@ -19,13 +19,13 @@
     "express-session": "^1.17",
     "connect-sqlite3": "^0.9",
     "bcryptjs": "^2.4",
-    "zod": "^3",
+    "zod": "^4",
     "feather-icons": "^4.29"
   },
   "devDependencies": {
     "prisma": "^5",
     "typescript": "^5",
-    "vite": "^5",
+    "vite": "^8",
     "@vitejs/plugin-react": "^4",
     "@types/express": "^4",
     "@types/express-session": "^1",
